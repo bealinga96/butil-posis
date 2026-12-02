@@ -1,0 +1,8 @@
+{
+  "appId": "com.saltandpepperr.butil",
+  "appName": "Butil POS",
+  "webDir": "www",
+  "server": {
+    "androidScheme": "https"
+  }
+}
